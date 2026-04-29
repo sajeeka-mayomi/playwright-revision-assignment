@@ -1,0 +1,52 @@
+{
+    "validCustomerTask1": {
+        "email": "customersajee@practicesoftwaretesting.com",
+        "password": "zone@testAuto123",
+        "displayName": "sajeeka Mayomi"
+    },
+    "validCustomerTask2": {
+        "email": "customersajee1@practicesoftwaretesting.com",
+        "password": "zone@testAuto123",
+        "displayName": "sajeeka 2 Mayomi 2"
+    },
+    "validCustomerTask3": {
+        "email": "customersajee2@practicesoftwaretesting.com",
+        "password": "zone@testAuto123",
+        "displayName": "sajeeka 3 Mayomi 3"
+    },
+    "validCustomerTask4": {
+        "email": "customersajee4@practicesoftwaretesting.com",
+        "password": "zone@testAuto123",
+        "displayName": "sajeeka 4 Mayomi 4"
+    },
+    "validCustomerTask5": {
+        "email": "customersajeeka5@practicesoftwaretesting.com",
+        "password": "zone@testAuto123",
+        "displayName": "sajeek 5 Mayomi 5"
+    },
+    "invalidCustomer": {
+        "email": "invalidcustomer@test.com",
+        "password": "customerwrongpassword"
+    },
+    "newUser": {
+        "firstName": "Playwright",
+        "lastName": "Student",
+        "dob": "1995-06-15",
+        "houseNumber": "42",
+        "address": "123 Test Street",
+        "city": "Colombo",
+        "state": "Western",
+        "country": "Sri Lanka",
+        "postcode": "10100",
+        "phone": "0771234567",
+        "email": "playwright.student@example.com",
+        "password": "Welcome01!"
+    },
+    "contactMessage": {
+        "firstName": "FirstName_Test",
+        "lastName": "LastName_Test",
+        "email": "customer@practicesoftwaretesting.com",
+        "subject": "Customer service",
+        "message": "Testing the contact form"
+    }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "playwright-revision-assignment",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright TypeScript take-home assignment for Practice Software Testing",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.54.1",
+    "typescript": "^5.8.3",
+    "@types/node": "^22.15.30"
+  }
+}

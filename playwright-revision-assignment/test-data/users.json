@@ -1,0 +1,31 @@
+{
+  "validCustomer": {
+    "email": "customer@practicesoftwaretesting.com",
+    "password": "welcome01",
+    "displayName": "Jane Doe"
+  },
+  "invalidCustomer": {
+    "email": "invalid@test.com",
+    "password": "wrongpassword"
+  },
+  "newUser": {
+    "firstName": "Playwright",
+    "lastName": "Student",
+    "dob": "1995-06-15",
+    "address": "123 Test Street",
+    "city": "Colombo",
+    "state": "Western",
+    "country": "LK",
+    "postcode": "10100",
+    "phone": "0771234567",
+    "email": "playwright.student@example.com",
+    "password": "Welcome01!"
+  },
+  "contactMessage": {
+    "firstName": "Playwright",
+    "lastName": "Student",
+    "email": "customer@practicesoftwaretesting.com",
+    "subject": "Customer service",
+    "message": "I am contacting you through the demo contact form to validate the Playwright automation workflow successfully."
+  }
+}
